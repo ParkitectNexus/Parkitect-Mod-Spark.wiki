@@ -1,0 +1,1 @@
+This is most used for custom Lampposts, but is usefull for any object that you want to snap (It will snap to the outer of a path)
