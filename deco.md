@@ -3,6 +3,11 @@ This is the type you want for Custom Scenery that could be placed anywhere.
 ### Options
 These are the settings that you can give to your scenery:
 
+**In Game name** **(required)**
+
+The name that will display in the game.
+
+
 **category**
 
 The category of your object
