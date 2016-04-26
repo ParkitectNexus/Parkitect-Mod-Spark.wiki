@@ -11,14 +11,14 @@ If you open the Mod-Setup window there will be a GameObject added to the scene c
 
 
 
-Exproting
+Exporting
 -----
-It's usefull to know how exporting works to understand what you are doing and what you are publishing. The steps that does the tool:
+It's useful to know how exporting works to understand what you are doing and what you are publishing. The steps that does the tool:
 
 ----
 **1. Creating Prefabs**
 
-The tool will create temporarily [Prefabs](http://docs.unity3d.com/Manual/Prefabs.html)(Preconfigured GameObjects) for all the object that are in the mod. So if tou edit your object in the scene it will be saved.
+The tool will create temporarily [Prefabs](http://docs.unity3d.com/Manual/Prefabs.html)(Preconfigured GameObjects) for all the object that are in the mod. So if you edit your object in the scene it will be saved.
 
 ----
 **2. Creating Assetbundle**
