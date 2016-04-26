@@ -20,6 +20,8 @@ Types
 
 Extra
 --------------
-- [FlatRideAnimator](flat-ride-animator)
+- [Recolorable](recolorable)
+- [Bounding Boxes](bounding-box)
+- [Flat Ride Animator](flat-ride-animator)
 - [FQA](fqa)
 - [Known Issues](known-issues)
