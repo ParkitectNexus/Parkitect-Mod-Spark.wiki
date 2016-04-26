@@ -18,6 +18,19 @@ Make sure that your Parkitect Game has a subfolder named `pnmods`. This folder w
 
 First thing you will do is installing [Unity](https://unity3d.com/) (If you had not already). In Unity you will setup all your mods. 
 
-Next you have to import the tool in Unity. 
+When you installed Untiy you have to create a new project, in this project you will setup all the mods.
 
-That's it, now you are able to setup your own mods in Unity :smile: 
+![Project Setup](http://i.imgur.com/LFk6uV5.png)
+
+If you are totally new to unity I recommend to take a look at [this page](http://docs.unity3d.com/Manual/LearningtheInterface.html) to learn about the interface: 
+
+Download the tool from the download link at the top. You will get a .unityPackage file. There are several ways of importing this:
+
+- From the menu:
+- - go Assets -> Import Package...
+
+- Double Click the package from Windows Explorer or Finder,
+(just make sure that you have the target project open or that it was the last opened project)
+
+
+That's it, now you are able to setup your own mods in Unity
