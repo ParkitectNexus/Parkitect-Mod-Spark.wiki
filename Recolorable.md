@@ -41,4 +41,3 @@ Next we have to configure that in the mod tool:
 Finished
 --------
 Now you have custom colors for your models! Congratulations!
-![Done!](http://i.imgur.com/A0OGysD.png)
