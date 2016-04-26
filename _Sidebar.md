@@ -1,7 +1,7 @@
 Basics
 -------
 - [Getting Started](getting-started)
-- [Your First Mod](your-first-mod)
+- [Add your first Object](your-first-object)
 
 Custom Scenery
 --------------
