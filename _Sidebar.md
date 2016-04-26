@@ -1,11 +1,25 @@
 Basics
 -------
+
+- [What does this tool do?](what-does-it-do)
 - [Getting Started](getting-started)
 - [Add your first Object](your-first-object)
+- [Exporting](exproting)
 
-Custom Scenery
+Types
 --------------
 
+- [Deco](deco)
+- [Trashbin](trashbin)
+- [Seating](seating)
+- [Lamp](lamp)
+- [Flat Ride](flat-ride)
+- [Shop](shop)
+- [Path Style](path-style)
+- [Coaster Car](coaster-car)
 
-Flat Rides
----------
+Extra
+--------------
+- [FlatRideAnimator](flat-ride-animator)
+- [FQA](fqa)
+- [Known Issues](known-issues)
