@@ -1,2 +1,24 @@
-## Options
-These are the settings that you can give to your scenery.
+This is the type you want for Custom Scenery that could be placed anywhere.
+
+### Options
+These are the settings that you can give to your scenery:
+
+**category**
+
+The category of your object
+
+**price** **(required)**
+
+The price of your item.
+
+**grid** (optional)
+
+If this item snaps to a grid.
+
+**heightDelta**  (optional)
+
+The unit step in which this item can be risen with the shift key. Set to 0 if not provided.
+
+**snapCenter**  (optional)
+
+If this items snaps to the center of the gridSubdivion, if false, snaps to corners.
