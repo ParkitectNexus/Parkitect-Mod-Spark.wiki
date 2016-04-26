@@ -1,0 +1,1 @@
+This is for custom Trashbins (It will snap to the outer of a path).
