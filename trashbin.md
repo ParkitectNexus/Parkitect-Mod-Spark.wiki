@@ -3,6 +3,9 @@ This is for custom Trashbins (It will snap to the outer of a path). You don't ha
 ### Options
 These are the settings that you can give to your scenery:
 
+**In Game name** **(required)**
+
+The name that will display in the game.
 
 **price** **(required)**
 
