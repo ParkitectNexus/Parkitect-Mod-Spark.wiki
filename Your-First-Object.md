@@ -1,6 +1,6 @@
 - [Mod Settings](#mod-settings)
 - [Adding Objects](#adding-objects)
-- [Programming](#programming)
+- [Object Types](#object-types)
 
 ---
 
