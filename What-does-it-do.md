@@ -1,5 +1,6 @@
-- [Introduction](#introduction)
-- [Setup](#setup)
+- [The tool](#the-tool)
+- [Exporting](#exporting)
+- [Loading Mods](#loading-mods)
 
 ---
 
