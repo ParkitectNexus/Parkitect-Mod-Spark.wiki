@@ -7,7 +7,8 @@ Introduction
 ------------
 Creating your first mod is peanuts. You'll only need a few things.
 
-* The [HPModLoader]()
+* The [Mod Spark]()
+* The [Depender]()
 * The [ParkitectNexus Client]()
 * Some Unity knowledge will go a long way
 * Some [Git(Hub) skills](https://github.com/blog/120-new-to-git) [Git Intro](https://github.com/blog/120-new-to-git)
